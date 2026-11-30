@@ -7,4 +7,5 @@ jobs:
   build:
     uses: lsd-consulting/shared-workflows/.github/workflows/build.yml@main
     with:
+      operating-system: ubuntu-22.04
       java-version: '21'
