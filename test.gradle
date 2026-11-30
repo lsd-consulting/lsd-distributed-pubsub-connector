@@ -24,7 +24,7 @@ dependencies {
     testImplementation 'org.testcontainers:testcontainers-junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-    testImplementation('io.github.lsd-consulting:lsd-distributed-generator-ui-service:5.0.0:wiremock-stubs'){
+    testImplementation('io.github.lsd-consulting:lsd-distributed-generator-ui-service:11.0.9:wiremock-stubs'){
         exclude group: "*", module: "*"
     }
 }
