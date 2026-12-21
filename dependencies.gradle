@@ -1,7 +1,7 @@
 dependencies {
     // Kotlin
-    implementation 'org.jetbrains.kotlin:kotlin-reflect:2.4.21'
-    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.4.21'
+    implementation 'org.jetbrains.kotlin:kotlin-reflect:2.5.0'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.5.0'
 
     // Spring
     compileOnly 'org.springframework.boot:spring-boot-autoconfigure'
